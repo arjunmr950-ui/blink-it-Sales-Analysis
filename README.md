@@ -74,7 +74,7 @@ Analyzes sales across different product categories and identifies the products c
 
 Compares outlet types, outlet locations, and other business metrics to identify high-performing stores and sales trends.
 
-![Outlet Analysis](Screenshot%202026-08-12%20000638.png)
+
 
 ---
 
@@ -82,7 +82,7 @@ Compares outlet types, outlet locations, and other business metrics to identify 
 
 This dashboard provides a comprehensive analysis of BlinkIT grocery sales by examining product performance, outlet trends, customer ratings, and sales distribution. The interactive visualizations help identify business opportunities, monitor key metrics, and support data-driven business decisions.
 
-![Project Analysis](Screenshot%202026-08-12%20000706.png)
+
 
 ---
 
@@ -93,7 +93,40 @@ The project uses a BlinkIT grocery sales dataset containing information on produ
 ![Dashboard Overview](Screenshot%202026-08-12%20000141.png)
 
 ---
+---
 
+## 🗄️ SQL Queries & Business Analysis
+
+SQL was used to explore the BlinkIT sales dataset and answer key business questions by writing optimized queries. The analysis focused on extracting meaningful insights from raw sales data to support business decision-making.
+
+### SQL Analysis Performed
+
+- Analyzed total sales across different outlet types
+- Identified top-performing product categories
+- Compared sales by outlet location and outlet size
+- Calculated average sales and customer ratings
+- Evaluated sales distribution by item fat content
+- Aggregated data using `SUM()`, `COUNT()`, and `AVG()`
+- Applied filtering, sorting, and grouping techniques
+- Used `CASE WHEN` statements for business categorization
+- Generated business insights using SQL queries
+
+### SQL Concepts Used
+
+- SELECT
+- WHERE
+- GROUP BY
+- ORDER BY
+- HAVING
+- CASE WHEN
+- SUM()
+- COUNT()
+- AVG()
+- Aggregate Functions
+
+- ![Project Analysis](Screenshot%202026-08-12%20000706.png)
+- ![Outlet Analysis](Screenshot%202026-08-12%20000638.png)
+- 
 ## 💼 Skills Demonstrated
 
 * Data Cleaning
