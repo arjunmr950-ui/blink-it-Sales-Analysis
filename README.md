@@ -66,7 +66,7 @@ Provides an interactive overview of BlinkIT sales performance, including sales K
 
 Analyzes sales across different product categories and identifies the products contributing most to overall revenue.
 
-
+![Sales Analysis](Screenshot%202026-08-12%20000251.png)
 
 ---
 
@@ -74,7 +74,7 @@ Analyzes sales across different product categories and identifies the products c
 
 Compares outlet types, outlet locations, and other business metrics to identify high-performing stores and sales trends.
 
-
+![Sales Analysis](Screenshot%202026-08-12%20000251.png)
 
 ---
 
