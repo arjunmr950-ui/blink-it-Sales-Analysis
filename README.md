@@ -57,8 +57,8 @@ Retail businesses generate large volumes of sales data across multiple products,
 ### Dashboard Overview
 
 Provides an interactive overview of BlinkIT sales performance, including sales KPIs, outlet performance, product analysis, and customer insights.
+![Sales Analysis](Screenshot%202026-08-12%20000251.png)
 
-![Dashboard Overview](Screenshot%202026-08-12%20000141.png)
 
 ---
 
@@ -66,7 +66,7 @@ Provides an interactive overview of BlinkIT sales performance, including sales K
 
 Analyzes sales across different product categories and identifies the products contributing most to overall revenue.
 
-![Sales Analysis](Screenshot%202026-08-12%20000251.png)
+
 
 ---
 
@@ -89,6 +89,8 @@ This dashboard provides a comprehensive analysis of BlinkIT grocery sales by exa
 ## 📂 Dataset
 
 The project uses a BlinkIT grocery sales dataset containing information on product categories, sales, outlet types, outlet locations, item characteristics, and customer ratings. The dataset served as the foundation for data cleaning, SQL analysis, KPI development, and Power BI dashboard creation.
+
+![Dashboard Overview](Screenshot%202026-08-12%20000141.png)
 
 ---
 
